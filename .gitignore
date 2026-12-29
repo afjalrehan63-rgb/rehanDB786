@@ -1,0 +1,17 @@
+
+# Compiled executable
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Binary database files
+*.bin
+
+# Temporary files
+temp*
+backup*
+
+# VS Code workspace settings
+.vscode/
