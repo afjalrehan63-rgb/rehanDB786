@@ -3,6 +3,7 @@
 #include<algorithm>
 #include<fstream>
 #include"rehanDB.h"
+#include<cmath> 
 int main()
 {   
     rehanDBA mydatabse;
