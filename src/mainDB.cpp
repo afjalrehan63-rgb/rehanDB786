@@ -4,6 +4,7 @@
 #include<fstream>
 #include"rehanDB.h"
 #include<IOMANIP>
+#include<cmath>
 int main()
 {   
     rehanDBA mydatabse;
