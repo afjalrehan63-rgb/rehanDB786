@@ -36,4 +36,4 @@ tellp and seekp function
 18)if filesystem::copy_file will give a success message then it does not means that the file has been copied successfully we shall have to check its
 return value too ... like error_code ec is there and we take bool check=filesystem::copy_file("main file name","file name in which we want to copy",ec(errorcode));
 now here the ec and check will both be check ...  ensure ... whether file has been successfully copied or not...
-
+Architecture B development branch. 
